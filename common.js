@@ -1,8 +1,8 @@
 // Shared helpers for popup and invoice pages.
 const FREE_CLIENT_LIMIT = 3;
 // TODO(owner): replace with your Gumroad product ID (Gumroad > Product > Content > License key section).
-const GUMROAD_PRODUCT_ID = "REPLACE_WITH_GUMROAD_PRODUCT_ID";
-const UPGRADE_URL = "https://gumroad.com/"; // TODO(owner): replace with your product URL
+const GUMROAD_PRODUCT_ID = "eJSCBLSK64tane0_NC2kTw==";
+const UPGRADE_URL = "https://jayniefer.gumroad.com/l/yftxb";
 
 const DEFAULTS = {
   clients: [],
