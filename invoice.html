@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Invoice - Freelancer Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+  <div class="layout">
+    <aside class="panel">
+      <a href="index.html">&larr; Back to timer</a>
+      <h1>Invoice</h1>
+
+      <label for="client">Client</label>
+      <select id="client"></select>
+
+      <label for="from">From date</label>
+      <input id="from" type="date">
+      <label for="to">To date</label>
+      <input id="to" type="date">
+
+      <label for="rate">Hourly rate</label>
+      <input id="rate" type="number" min="0" step="0.01">
+      <label for="tax">Tax %</label>
+      <input id="tax" type="number" min="0" step="0.1" value="0">
+      <label for="currency">Currency (e.g. USD, EUR, MYR)</label>
+      <input id="currency" type="text" maxlength="3" value="USD">
+      <label for="invNo">Invoice number</label>
+      <input id="invNo" type="text" maxlength="30">
+
+      <h2>Your details</h2>
+      <label for="myName">Name / business</label>
+      <input id="myName" type="text" maxlength="80">
+      <label for="myEmail">Email</label>
+      <input id="myEmail" type="text" maxlength="80">
+      <label for="myAddress">Address / payment info</label>
+      <input id="myAddress" type="text" maxlength="160">
+
+      <button id="printBtn" class="primary">Print / Save as PDF</button>
+
+      <h2>Pro</h2>
+      <div id="proStatus" class="muted"></div>
+      <div id="proForm">
+        <input id="licenseKey" type="text" placeholder="License key">
+        <button id="activateBtn">Activate</button>
+        <a id="upgradeLink" target="_blank" rel="noopener">Get Pro</a>
+        <div id="licenseMsg" class="muted"></div>
+      </div>
+    </aside>
+
+    <main id="invoice"></main>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="invoice.js"></script>
+</body>
+</html>

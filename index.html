@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Freelancer Timer &amp; Invoice - free online time tracker and invoice maker</title>
+  <meta name="description" content="Track billable hours per client and turn them into a printable invoice in one click. No account. Your data stays in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="popup webapp">
+  <header>
+    <h1>Freelancer Timer</h1>
+    <span id="proBadge" class="badge hidden">PRO</span>
+  </header>
+
+  <section id="timerBox">
+    <div id="clock">00:00:00</div>
+    <select id="clientSelect"></select>
+    <input id="desc" type="text" placeholder="What are you working on?" maxlength="120">
+    <button id="toggleBtn" class="primary">Start</button>
+  </section>
+
+  <section>
+    <details id="addClientBox">
+      <summary>+ Add client <span id="limitNote" class="muted"></span></summary>
+      <div class="row">
+        <input id="newName" type="text" placeholder="Client name" maxlength="60">
+        <input id="newRate" type="number" min="0" step="0.01" placeholder="Hourly rate">
+        <button id="addClientBtn">Add</button>
+      </div>
+      <div id="clientMsg" class="muted"></div>
+    </details>
+  </section>
+
+  <section>
+    <h2>Recent entries <span id="totalToday" class="muted"></span></h2>
+    <ul id="entries"></ul>
+  </section>
+
+  <footer>
+    <button id="invoiceBtn" class="primary">Create invoice</button>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
