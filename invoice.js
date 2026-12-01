@@ -21,7 +21,7 @@ async function init() {
 
   const sel = $("client");
   if (state.clients.length === 0) {
-    sel.append(el("option", { value: "", textContent: "No clients yet - add one in the popup" }));
+    sel.append(el("option", { value: "", textContent: "No clients yet - add one on the timer page" }));
   }
   state.clients.forEach((c) => sel.append(el("option", { value: c.id, textContent: c.name })));
   syncRate();

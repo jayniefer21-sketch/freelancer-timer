@@ -47,3 +47,14 @@ th.num, td.num { text-align: right; }
 }
 
 body.webapp { width: 100%; max-width: 380px; margin: 24px auto; padding: 16px; border: 1px solid var(--line); border-radius: 10px; }
+
+@media (max-width: 720px) {
+  body.page { padding: 12px; }
+  .layout { grid-template-columns: 1fr; gap: 16px; }
+  #invoice { padding: 16px; min-height: 0; overflow-x: auto; }
+  .inv-head { flex-direction: column; gap: 12px; }
+  .inv-head .right { text-align: left; }
+  .totals { width: 100%; }
+  th, td { padding: 6px 4px; font-size: 13px; }
+  body.webapp { margin: 0 auto; border: 0; border-radius: 0; }
+}
